@@ -1,7 +1,7 @@
 {
-  "total_contributions_text": "248 contributions in the last year",
-  "total_contributions_count": 248,
-  "current_streak": 9,
+  "total_contributions_text": "249 contributions in the last year",
+  "total_contributions_count": 249,
+  "current_streak": 10,
   "longest_streak": 125,
   "best_day": {
     "date": "2026-06-16",
@@ -20,7 +20,7 @@
     "2026-09": 34,
     "2026-10": 36,
     "2026-11": 33,
-    "2026-12": 22
+    "2026-12": 23
   },
   "days": [
     {
@@ -1865,6 +1865,11 @@
     },
     {
       "date": "2026-12-24",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
       "count": 0,
       "level": 0
     }
